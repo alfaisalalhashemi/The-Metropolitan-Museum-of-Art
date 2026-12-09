@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the metropolitan museum of art</title>
+</head>
+<body align="center">
+     <style>
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+    </style>
+    <nav>
+        <a href="index.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Museum History.html">Museum History</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Collections.html">Collections</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Famous Artworks.html">Famous Artworks</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Virtual Tour.html">Virtual Tour</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </nav>
+    <hr color="#B08D35" size="2">
+<center>◇ ✦ ◇</center>
+<hr color="#B08D35" size="2">
+    <title>The Metropolitan Museum of Art</title>
+    <style>
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: hsl(40, 70%, 74%);
+    color: #29251f;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #713d29;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 16px;
+    color: #71685e;
+}
+
+.search {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 22px;
+    border: 1px solid #c9bba9;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: rgb(245, 244, 240);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th {
+    background: #713d29;
+    color: rgb(252, 249, 241);
+    padding: 18px 14px;
+    text-align: left;
+}
+
+td {
+    padding: 17px 14px;
+    border-bottom: 1px solid #eee5da;
+    line-height: 1.5;
+}
+
+tr:hover {
+    background: #e0b97e;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #713d29;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #71685e;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    body {
+        padding: 25px 12px;
+    }
+}
+</style>
+
+    
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Famous Paintings at The Met</h1>
+    <p>
+        Discover eight remarkable masterpieces
+        from the Metropolitan Museum of Art.
+    </p>
+</header>
+
+<input
+    type="text"
+    id="searchInput"
+    class="search"
+    placeholder="Search for a painting or artist..."
+>
+
+<div class="table-wrapper">
+<table id="artTable">
+
+<thead>
+<tr>
+    <th>Painting</th>
+    <th>Artist</th>
+    <th>Year</th>
+    <th>What Makes It Special</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Madame X</td>
+<td>John Singer Sargent</td>
+<td>1884</td>
+<td>Famous for its elegance, bold portrait style, and iconic black dress.</td>
+</tr>
+
+<tr>
+<td>Young Woman with a Water Pitcher</td>
+<td>Johannes Vermeer</td>
+<td>c. 1662</td>
+<td>Known for its beautiful use of natural light and delicate details.</td>
+</tr>
+
+<tr>
+<td>Self-Portrait with a Straw Hat</td>
+<td>Vincent van Gogh</td>
+<td>1887</td>
+<td>Recognized for expressive brushstrokes and vibrant colors.</td>
+</tr>
+
+<tr>
+<td>The Harvesters</td>
+<td>Pieter Bruegel the Elder</td>
+<td>1565</td>
+<td>Depicts rural life and the harvest season in great detail.</td>
+</tr>
+
+<tr>
+<td>Washington Crossing the Delaware</td>
+<td>Emanuel Leutze</td>
+<td>1851</td>
+<td>Represents courage and leadership during American history.</td>
+</tr>
+
+<tr>
+<td>Bridge over a Pond of Water Lilies</td>
+<td>Claude Monet</td>
+<td>1899</td>
+<td>Celebrates nature, reflections, and the Impressionist style.</td>
+</tr>
+
+<tr>
+<td>Juan de Pareja</td>
+<td>Diego Velázquez</td>
+<td>1650</td>
+<td>Famous for its remarkable realism and powerful human expression.</td>
+</tr>
+
+<tr>
+<td>The Musicians</td>
+<td>Caravaggio</td>
+<td>c. 1597</td>
+<td>Notable for its dramatic lighting and lively composition.</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<footer>
+    <p>Source: The Metropolitan Museum of Art (The Met)</p>
+    <p>Art History Project | 2026</p>
+</footer>
+
+</div>
+
+<script>
+
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup", function() {
+
+    let filter = searchInput.value.toLowerCase();
+
+    let rows = document.querySelectorAll("#artTable tbody tr");
+
+    rows.forEach(function(row) {
+
+        let text = row.textContent.toLowerCase();
+
+        row.style.display = text.includes(filter)
+            ? ""
+            : "none";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+
+
+    <div class="footer">
+        جميع الحقوق محفوظة للطالبة جود يوسف الكيتانية &copy;
+    </div>
+
+</div>
+</body>
+</html>

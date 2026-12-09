@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Collection | The Met</title>
+
+    <style>
+
+        /* General Settings */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, Arial, sans-serif;
+            background-color: #E9DFCC;
+            color: #3B281D;
+            line-height: 1.8;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #3B281D;
+            color: #D8B779;
+            text-align: center;
+            padding: 45px 15px;
+            border-bottom: 5px solid #C5A46D;
+        }
+
+        header h1 {
+            font-size: 42px;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        header h2 {
+            font-size: 21px;
+            font-weight: normal;
+        }
+
+        header p {
+            margin-top: 12px;
+            font-size: 16px;
+            color: #E9DFCC;
+        }
+
+        /* Navigation */
+
+        nav {
+            background-color: #765438;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #F5EBD9;
+            text-decoration: none;
+            margin: 0 18px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #E3C17E;
+        }
+
+        /* Introduction */
+
+        .intro {
+            text-align: center;
+            padding: 45px 20px 20px;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .intro h2 {
+            color: #765438;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            color: #665344;
+            font-size: 17px;
+        }
+
+        /* Collection Cards */
+
+        .container {
+            max-width: 1100px;
+            margin: 35px auto 55px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .card {
+            background-color: #F8F3E9;
+            border: 1px solid #C5A46D;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(59,40,29,0.12);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(59,40,29,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 22px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            color: #765438;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #665344;
+            font-size: 16px;
+        }
+
+        /* More Button */
+
+        .more {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 22px;
+            background-color: #B18A50;
+            color: #FFFFFF;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .more:hover {
+            background-color: #3B281D;
+            color: #E3C17E;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #3B281D;
+            color: #E9DFCC;
+            text-align: center;
+            padding: 25px 15px;
+            border-top: 4px solid #C5A46D;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 650px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            header h2 {
+                font-size: 17px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+                font-size: 14px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .intro h2 {
+                font-size: 25px;
+            }
+
+            .card img {
+                height: 230px;
+            }
+        }
+
+    </style>
+<nav>
+        <a href="index.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Museum History.html">Museum History</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Collections.html">Collections</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Famous Artworks.html">Famous Artworks</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="Virtual Tour.html">Virtual Tour</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </nav>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header id="home">
+
+        <h1>THE MET</h1>
+
+        <h2>The Metropolitan Museum of Art</h2>
+
+        <p>
+            Discover a World of Art, Culture and History
+        </p>
+
+    </header>
+
+
+    <!-- Navigation Bar -->
+
+    <nav>
+
+        <a href="#home">Home</a>
+
+        
+    </nav>
+
+
+    <!-- Introduction -->
+
+    <section class="intro" id="about">
+
+        <h2>Welcome to The Met</h2>
+
+        <p>
+            The Metropolitan Museum of Art in New York City
+            is one of the most famous art museums in the world.
+            It houses a diverse collection of artworks and
+            historical objects that tell the story of human
+            civilizations across thousands of years.
+        </p>
+
+    </section>
+
+
+    <!-- Collection Gallery -->
+
+    <main class="container" id="gallery">
+
+
+        <!-- First Card -->
+
+        <div class="card">
+
+            <img
+                src="مصر.jpg"
+                alt="Ancient Egyptian Art">
+
+            <div class="card-content">
+
+                <h3>Ancient Egyptian Art</h3>
+
+                <p>
+                    The museum features an impressive collection
+                    of ancient Egyptian artifacts, including
+                    statues, coffins and objects that reflect
+                    the greatness of ancient Egyptian civilization.
+                </p>
+
+                <a class="more"
+                   href="https://www.metmuseum.org/art/collection"
+                   target="_blank">
+                    Explore More
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Second Card -->
+
+        <div class="card">
+
+            <img
+                src="اوروبي.jpg"
+                alt="European Art">
+
+            <div class="card-content">
+
+                <h3>European Art</h3>
+
+                <p>
+                    The museum displays wonderful European
+                    paintings by famous artists. These artworks
+                    show the development of painting and art
+                    throughout different historical periods.
+                </p>
+
+                <a class="more"
+                   href="https://www.metmuseum.org/art/collection"
+                   target="_blank">
+                    Explore More
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Third Card -->
+
+        <div class="card">
+
+            <img
+                src="اغريقي.jpg"
+                alt="Greek and Roman Art">
+
+            <div class="card-content">
+
+                <h3>Greek and Roman Art</h3>
+
+                <p>
+                    The museum contains sculptures, statues
+                    and ancient objects from Greek and Roman
+                    civilizations, reflecting the creativity
+                    and artistic skills of ancient people.
+                </p>
+
+                <a class="more"
+                   href="https://www.metmuseum.org/art/collection"
+                   target="_blank">
+                    Explore More
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Fourth Card -->
+
+        <div class="card">
+
+            <img
+                src="الاسلامي.jpg"
+                alt="Islamic Art">
+
+            <div class="card-content">
+
+                <h3>Islamic Art</h3>
+
+                <p>
+                    This collection showcases the beauty
+                    of Islamic art through decorations,
+                    calligraphy, textiles and historical
+                    objects that reflect Islamic culture.
+                </p>
+
+                <a class="more"
+                   href="https://www.metmuseum.org/art/collection"
+                   target="_blank">
+                    Explore More
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            THE MET - The Metropolitan Museum of Art
+        </p>
+
+        <p>
+           جميع الحقوق محفوظة للطالبة جود يوسف الكيتانية &copy;
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
